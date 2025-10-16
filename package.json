@@ -1,23 +1,39 @@
 {
-  "name": "studyhub",
+  "name": "EduBee",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build --turbopack",
+    "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "export": "next build",
+    "restructure": "node restructure.js"
   },
   "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@pusher/push-notifications-server": "^1.2.7",
+    "@pusher/push-notifications-web": "^1.1.0",
+    "aos": "^3.0.0-beta.6",
+    "cloudinary": "^2.7.0",
+    "firebase": "^12.3.0",
+    "firebase-admin": "^13.5.0",
+    "framer-motion": "^12.23.22",
+    "lucide-react": "^0.544.0",
+    "next": "15.5.4",
+    "next-pwa": "^5.6.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "next": "15.5.4"
+    "react-firebase-hooks": "^5.1.1",
+    "react-icons": "^5.5.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
     "eslint": "^9",
     "eslint-config-next": "15.5.4",
-    "@eslint/eslintrc": "^3"
+    "tailwindcss": "^4"
   }
 }
